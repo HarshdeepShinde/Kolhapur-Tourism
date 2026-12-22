@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kolhapur Tourism</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="#about">About</a><a href="#places">Places</a><a href="#food">Food &amp; Shopping</a>
+  <a href="#travel">Travel</a><a href="#plan">Trip Cost</a><a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <div class="hero">
+    <h1>Kolhapur</h1>
+    <p lang="mr">कोल्हापूर मध्ये आपले स्वागत आहे</p>
+    <p>Evenings by Rankala, mornings at Panhala</p>
+  </div>
+  <svg viewBox="0 0 800 150" preserveAspectRatio="none" aria-hidden="true">
+    <path stroke="#ffd166" stroke-width="4" stroke-dasharray="60 30" fill="none" d="M0 30H800M40 70H800M0 110H760"/>
+  </svg>
+</header>
+
+<main>
+<section id="about">
+  <h2>About the city</h2>
+  <p>Kolhapur is a historic city on the banks of the <strong>Panchganga River</strong> in southern Maharashtra. Once the seat of a Maratha princely state, it is closely associated with the reformer <em>Rajarshi Shahu Maharaj</em>. It is known for the Mahalakshmi (Ambabai) Temple, wrestling, jaggery, Kolhapuri chappals and fiery food.</p>
+  <p><mark>Best time to visit: October to February.</mark> Visit in the monsoon for waterfalls.</p>
+</section>
+
+<section id="places">
+  <h2>Places to visit</h2>
+  <div class="bar">
+    <button class="on" data-f="all">All</button><button data-f="temple">Temples</button>
+    <button data-f="history">History</button><button data-f="nature">Nature</button>
+    <input type="search" id="search" placeholder="Search places" aria-label="Search places">
+  </div>
+  <div class="grid">
+    <article data-c="temple"><h3>🛕 Mahalakshmi Temple</h3><p>Ancient stone temple of Goddess Ambabai, a major Shakti Peeth in the heart of the city.</p></article>
+    <article data-c="temple"><h3>⛰️ Jyotiba Temple</h3><p>Hill shrine about 20 km away, famous for the pink gulal of the Chaitra fair.</p></article>
+    <article data-c="history"><h3>🏰 Panhala Fort</h3><p>Hill fort about 20 km away, linked with Chhatrapati Shivaji Maharaj.</p></article>
+    <article data-c="history"><h3>🏛️ New Palace Museum</h3><p>Royal palace displaying weapons, costumes and the life of the Kolhapur rulers.</p></article>
+    <article data-c="nature"><h3>🌊 Rankala Lake</h3><p>Evening promenade with boating, snacks and sunset views.</p></article>
+    <article data-c="nature"><h3>🦬 Radhanagari Sanctuary</h3><p>Western Ghats forest known for the Indian gaur (bison) and a dam.</p></article>
+    <article data-c="temple"><h3>🪔 Kopeshwar Temple</h3><p>Richly carved Shiva temple at Khidrapur, about 60 km from the city.</p></article>
+    <article data-c="history"><h3>🎨 Town Hall Museum</h3><p>Archaeological finds and paintings in a Gothic-style building.</p></article>
+  </div>
+  <p id="none" hidden>No places match. Try another name.</p>
+</section>
+
+<section id="food">
+  <h2>Food and shopping</h2>
+  <div class="grid">
+    <article><h3>Taste</h3><ul><li>Tambda Rassa (red curry)</li><li>Pandhra Rassa (white curry)</li><li>Kolhapuri Misal</li><li>Bhadang (spiced puffed rice)</li></ul></article>
+    <article><h3>Buy</h3><ul><li>Kolhapuri chappals</li><li>Kolhapuri saaj (necklace)</li><li>Jaggery (gul)</li><li>Kanda-lasun masala</li></ul></article>
+    <article><h3>Celebrate</h3><ul><li>Navratri and Dussehra</li><li>Kirnotsav: sunlight reaches the Ambabai idol</li><li>Jyotiba Chaitra Yatra</li></ul></article>
+  </div>
+</section>
+
+<section id="travel">
+  <h2>How to reach</h2>
+  <div class="scroll"><table>
+    <caption>Approximate distances and options</caption>
+    <tr><th>Mode</th><th>Details</th></tr>
+    <tr><td>✈️ Air</td><td>Kolhapur Airport (Ujalaiwadi)</td></tr>
+    <tr><td>🚆 Rail</td><td>Shri Chhatrapati Shahu Maharaj Terminus</td></tr>
+    <tr><td>🚌 Road</td><td>Pune about 230 km, Mumbai about 375 km, Goa about 210 km</td></tr>
+  </table></div>
+  <h3 style="margin-top:1.5rem">A two-day plan</h3>
+  <ol><li>Ambabai Temple, New Palace, Rankala Lake at sunset.</li><li>Panhala Fort in the morning, then Jyotiba Temple.</li></ol>
+  <details><summary>What should I wear to temples?</summary><p>Modest clothing that covers shoulders and knees.</p></details>
+  <details><summary>Is the food very spicy?</summary><p>Often, yes. Ask for less spice when you order.</p></details>
+  <iframe title="Map of Kolhapur" loading="lazy" src="https://www.google.com/maps?q=Kolhapur,Maharashtra&output=embed"></iframe>
+</section>
+
+<section id="plan">
+  <h2>Estimate your trip cost</h2>
+  <form id="calc">
+    <label>Travellers <input type="number" id="people" min="1" max="50" value="2" required></label>
+    <label>Days <input type="number" id="days" min="1" max="15" value="2" required></label>
+    <label>Style <select id="style"><option value="1500">Budget</option><option value="3000">Comfort</option><option value="6000">Premium</option></select></label>
+    <button>Calculate</button>
+    <output id="total" aria-live="polite"></output>
+  </form>
+  <small>Rough planning figures per person per day, excluding travel to Kolhapur.</small>
+</section>
+
+<section id="contact">
+  <h2>Contact details</h2>
+  <div class="scroll"><table>
+    <tr><th>Office or service</th><th>Phone</th></tr>
+    <tr><td>MTDC Kolhapur, 254/B Udyog Bhavan, Assembly Road, 416001</td><td><a href="tel:02312652935">0231-2652935</a></td></tr>
+    <tr><td>District Collector Office</td><td><a href="tel:02312654811">0231-2654811</a></td></tr>
+    <tr><td>District Control Room</td><td><a href="tel:02312659232">0231-2659232</a></td></tr>
+    <tr><td>Municipal Corporation Helpline</td><td><a href="tel:18002331913">1800 233 1913</a></td></tr>
+    <tr><td>Emergency / Police / Fire / Ambulance</td><td>112 / 100 / 101 / 108</td></tr>
+    <tr><td>Women Helpline</td><td>1091</td></tr>
+  </table></div>
+  <h3 style="margin:1.5rem 0 .7rem">Send an enquiry</h3>
+  <form id="enquiry">
+    <input id="name" placeholder="Your name" aria-label="Name" required>
+    <input type="email" placeholder="Email" aria-label="Email" required>
+    <input type="tel" placeholder="10-digit mobile" aria-label="Mobile" pattern="[0-9]{10}" required>
+    <label>Visit date <input type="date" id="date"></label>
+    <textarea rows="4" placeholder="Your question" aria-label="Question" required></textarea>
+    <button>Send enquiry</button>
+    <output id="msg" aria-live="polite"></output>
+  </form>
+</section>
+</main>
+
+<footer><p>&copy; <span id="year"></span> Kolhapur Tourism (student project, not an official website)</p></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
